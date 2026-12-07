@@ -1,1 +1,0 @@
-var e={name:`Liftprint`,homePath:`/apps/liftprint/`,privacyPath:`/apps/liftprint/privacy-policy/`,icon:`/apps/liftprint/icon.svg`,iconDark:`/apps/liftprint/icon-dark.svg`,touchIcon:`/apps/liftprint/apple-touch-icon.png`,email:`o.j.smitaite@gmail.com`,stores:{}};export{e as t};
