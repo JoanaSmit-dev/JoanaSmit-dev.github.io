@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 256 256"><style>
+.bar{fill:#241F33}.g{fill:#3E8E16}.p{fill:#C81E6E}.t{fill:#0E8A92}
+@media (prefers-color-scheme: dark){.bar{fill:#F4F1FA}.g{fill:#8CFF6B}.p{fill:#FF5CA8}.t{fill:#5CE0E6}}
+</style>
+  <g transform="translate(128 128) scale(0.88) rotate(45) translate(-128 -128)">
+    <g class="bar">
+      <rect x="208" y="110" width="6" height="36" rx="2"/><rect x="42" y="110" width="6" height="36" rx="2"/>
+      <rect x="217" y="69" width="20" height="118" rx="8"/><rect x="19" y="69" width="20" height="118" rx="8"/>
+      <rect x="241" y="88" width="14" height="80" rx="6"/><rect x="1" y="88" width="14" height="80" rx="6"/>
+      <rect x="258" y="117" width="10" height="22" rx="4"/><rect x="-12" y="117" width="10" height="22" rx="4"/>
+    </g>
+    <rect x="52" y="115" width="44.4" height="26" rx="13" class="g"/>
+    <rect x="107.5" y="116.95" width="46.1" height="22.1" rx="11.05" class="p"/>
+    <rect x="164.6" y="115" width="39.4" height="26" rx="13" class="t"/>
+  </g>
+</svg>
